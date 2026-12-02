@@ -7,7 +7,7 @@ Read the lines out loud once before recording; change any word that feels unnatu
 ## Setup before recording
 
 - Serve or open the hosted site in a fresh window. Browser zoom 110 to 125 percent.
-- Hosted URL: `<PUBLIC SITE URL>` (replace). Keep the tab on the **Ask** card.
+- Hosted URL: `https://open-agentic-web-entry.netlify.app/`. Keep the tab on the **Ask** card.
 - Do not paste any API key on screen. Do not open the AI model tab with a key in it.
 - Clear the request box. Open the Messages tab once beforehand so it is empty.
 - Record at 1080p with your microphone only, no music.

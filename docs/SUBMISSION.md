@@ -37,7 +37,7 @@ Agents that run in your browser, ask before calling other agent sites, and find 
 | Called by other agentic websites | `meeting_coordinator` listed in `agent-manifest.json` under `linking.exports`; other sites reference `<SITE BASE>meeting_coordinator` |
 | Validator page | `validator/index.html` |
 
-Site base: `https://open-agentic-web-entry.vercel.app` (the folder that holds `agent-manifest.json`).
+Site base: `https://open-agentic-web-entry.netlify.app` (the folder that holds `agent-manifest.json`).
 
 ## What is original and what is reused
 
@@ -67,8 +67,8 @@ Not used: the Otari email and "problem faced" fields do not apply. (The key pane
 
 1. Create the public GitHub repo, push this folder (MIT licence is included). Repo URL: `https://github.com/rishabhcli/open-agentic-web-entry`
 2. Publish `site/` on a static host (for example GitHub Pages serving the `site/` folder or a `gh-pages` branch).
-3. Before publishing run `node tools/build.mjs --base https://open-agentic-web-entry.vercel.app/` (trailing slash), commit the rewritten JSON, then publish.
-4. After publishing run `node tools/validate.mjs https://open-agentic-web-entry.vercel.app/agent-manifest.json`. It must print `CONFORMS` with zero errors and no NO_CORS warning.
+3. Before publishing run `node tools/build.mjs --base https://open-agentic-web-entry.netlify.app/` (trailing slash), commit the rewritten JSON, then publish.
+4. After publishing run `node tools/validate.mjs https://open-agentic-web-entry.netlify.app/agent-manifest.json`. It must print `CONFORMS` with zero errors and no NO_CORS warning.
 5. Open the live site in a normal browser: submit the first example, approve both consent cards, check the graph turns green, run the Self-test tab (13 PASS), open `validator/`.
 6. Record the video (see `docs/DEMO_SCRIPT.md`): Rishabh speaking in his own voice, under 2:00, uploaded as a public YouTube video. Video URL: `<YOUTUBE URL>`
 7. Screenshots (at least two; suggested four): the results with ranked slots; the Agent graph tab after a run; the Messages tab; the validator page showing a broken example.
